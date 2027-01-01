@@ -12,12 +12,13 @@
 
   opacity: 0;
   pointer-events: none;
+  visibility: hidden;
 }
 
 .modal-overlay.is-open {
   opacity: 1;
   pointer-events: auto;
-  /* transition: opacity 250ms ease-in-out; */
+  visibility: visible;
 }
 
 .modal {
@@ -79,7 +80,6 @@
   display: flex;
   flex-direction: column;
   gap: 4px;
-  margin-bottom: 8px;
 }
 
 .modal-form-input:focus {
@@ -149,6 +149,7 @@
   letter-spacing: 0.04em;
   color: #fff;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   display: block;
   margin: 24px auto 0;
 }
